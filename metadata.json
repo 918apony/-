@@ -1,0 +1,6 @@
+{
+  "name": "文言文 AI 閱讀輔助系統",
+  "description": "提供中學生閱讀經典文言文（《賣油翁》、《五柳先生傳》、《張釋之執法》、《世說新語選》）的 AI 互動學習輔助網站。具備仿 ChatGPT 的極簡對話介面、彈出式課文面板，以及後端學習歷程 Excel 匯出功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
